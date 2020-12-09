@@ -6,7 +6,7 @@ General RESTful query URL pattern is like the following.
 Responses are `JSON` coded.
 
 ### NB: passphrase protected projects 
-You will need to add `passphrase` to each function call as one URL parameter. For example, 
+If your project has been setup to use passphrase, you will need to add `passphrase` to each function call as one URL parameter. For example, 
 ```python
 import requests
 
