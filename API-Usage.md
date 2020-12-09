@@ -5,6 +5,16 @@ General RESTful query URL pattern is like the following.
 ```
 Responses are `JSON` coded.
 
+### NB: passphrase protected projects 
+You will need to add `passphrase` to each function call as one URL parameter. For example, 
+```python
+import requests
+
+url = 'http://localhost:8000/api/docs/?passphrase=123'
+response = requests.get(url)
+print(response.content)
+```
+
 ## List of functions
 ### **get documents list: `/api/docs/`**
 ```python
