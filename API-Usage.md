@@ -51,7 +51,7 @@ Response will be a dictionary like the following.
 ```
 
 - `sentences` array contains the sentences start/end offsets.
-- `annotations` array contains the UMLS concept mentions (details as follows).
+- `annotations` array contains the UMLS concept mentions ([details](https://github.com/Honghan/klannotation/wiki/UMLS-concept-mention-structure)).
 - `phenotypes` array contains the mentions of entities in the customised gazetteer.
 
 
