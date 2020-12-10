@@ -41,6 +41,29 @@ Response will be a dictionary like the following.
 }
 ```
 
+### search documents: `/api/search_docs/{query}/`, where `query` can be regular expressions.
+**NB: search might be slow when the documents are more than 10k**
+```python
+import requests
+
+url = 'http://localhost:8000/api/search_docs/AFib/'
+response = requests.get(url)
+print(response.content)
+```
+Response will be a list of ids, which are of those matched to the searches.
+
+### search annotations: `/api/search_anns/{query}/`, where `query` can be regular expressions.
+`query` is matched to `preferred labels`, `CUI`, `str` (original string) and `customised dictionary term types` 
+**NB: search might be slow when the documents are more than 10k**
+```python
+import requests
+
+url = 'http://localhost:8000/api/search_anns/AFib/'
+response = requests.get(url)
+print(response.content)
+```
+Response will be a list of ids, which are of those whose annotations are matched to the searches.
+
 ### **get document details using a mapping: `/api/doc_content_mapping/`**
 ```python
 import requests
