@@ -1,22 +1,22 @@
 UMLS concept mention structure:
-```json
+```javascript
 {
       "ruled_by": [
-        "negation_filters.json"
+        "negation_filters.json" // can be a list of filters including negation, not-a-mention, hypothetical, abbreviation etc.
       ],
-      "end": 1734,
-      "pref": "Bleeding",
-      "negation": "Negated",
-      "sty": "Pathologic Function",
-      "start": 1726,
+      "end": 1734, // end offset of the annotated term
+      "pref": "Bleeding", // preferred label from UMLS for this concept
+      "negation": "Negated", // "Negated" or "Affirmed"
+      "sty": "Pathologic Function", // semantic type of the UMLS concept
+      "start": 1726, // start offset of the annotated term
       "study_concepts": [
         "Bleeding"
       ],
-      "experiencer": "Patient",
-      "str": "bleeding",
-      "temporality": "Recent",
-      "id": "cui-47",
-      "cui": "C0019080"
+      "experiencer": "Patient", // "Patient" or "Others"
+      "str": "bleeding", // the string of the annotated term
+      "temporality": "Recent", // "Recent", "Past" or "Hypothetical"
+      "id": "cui-47", // internal ID, ignore it
+      "cui": "C0019080" // UMLS CUI id
 }
 ```
 - `ruled_by` gives the rule set that the annotation matched. Generally, there are several types of rules of
